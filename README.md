@@ -30,6 +30,12 @@ El prefijo de la ontología de *Sensores Medioambientales* es: `edintmed` public
 | **resources/**     | Incluye los logos del proyecto                                                                                                                                                 |
 | **shapes/**        | Contiene los SHACL shapes utilizadas para definir y validar las restricciones de la ontología.                                                                                |
 
+# Relación con ontologías anteriores (Relationship with previous ontologies)
+
+Esta ontología, junto con la [Ontología EDINT de Contaminación Acústica](https://github.com/EDINT-Ontologia/edint-ontologia-contaminacion-acustica), sustituye a la ontología `http://vocab.ciudadesabiertas.es/def/medio-ambiente/contaminacion-acustica`, desarrollada en los proyectos OpenCityData y Ciudades Abiertas (repositorio [opencitydata/vocab-medio-ambiente-contaminacion-acustica](https://github.com/opencitydata/vocab-medio-ambiente-contaminacion-acustica)), que está deprecada. Las estaciones de medida y las observaciones genéricas que incluía se modelan ahora en esta ontología.
+
+*Together with the EDINT Noise Pollution ontology, this ontology supersedes the deprecated ontology `http://vocab.ciudadesabiertas.es/def/medio-ambiente/contaminacion-acustica`.*
+
 # Mantenimiento y evolución (Maintenance and evolution)
 
 Para manejar las incidencias o mejoras sugeridas con respecto a la ontología, recomendamos seguir las guías proporcionadas en ([Issues Management](./ISSUES.md)) para generar una incidencia.

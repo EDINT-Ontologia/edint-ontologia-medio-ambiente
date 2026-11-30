@@ -113,6 +113,7 @@
                 <rdfs:label xml:lang="en">SOSA/SSN</rdfs:label>
             </rdf:Description>
         </widoco:vocabularyLabel>
+        <rdfs:seeAlso rdf:resource="http://vocab.ciudadesabiertas.es/def/medio-ambiente/contaminacion-acustica"/>
     </owl:Ontology>
     <foaf:Organization rdf:about="https://oeg.fi.upm.es/">
         <foaf:name>Ontology Engineering Group, UPM</foaf:name>
