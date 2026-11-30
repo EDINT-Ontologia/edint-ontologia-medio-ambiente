@@ -41,6 +41,7 @@
         <vann:preferredNamespaceUri>https://edint.es/def/medio-ambiente#</vann:preferredNamespaceUri>
         <rdfs:label xml:lang="en">Environmental Sensors</rdfs:label>
         <rdfs:label xml:lang="es">Sensores Medioambientales</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://vocab.ciudadesabiertas.es/def/medio-ambiente/contaminacion-acustica"/>
         <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-medio-ambiente/releases/tag/v0.2.0"/>
         <owl:versionInfo>0.2.1</owl:versionInfo>
         <schema:codeRepository rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-medio-ambiente"/>

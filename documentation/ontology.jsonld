@@ -347,6 +347,9 @@
     "@language" : "es",
     "@value" : "Sensores Medioambientales"
   } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "http://vocab.ciudadesabiertas.es/def/medio-ambiente/contaminacion-acustica"
+  } ],
   "http://www.w3.org/2002/07/owl#imports" : [ {
     "@id" : "http://qudt.org/2.1/schema/qudt"
   }, {
