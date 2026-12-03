@@ -155,9 +155,9 @@
     
 
 
-    <!-- http://schema.org/manufacturer -->
+    <!-- https://schema.org/manufacturer -->
 
-    <owl:ObjectProperty rdf:about="http://schema.org/manufacturer"/>
+    <owl:ObjectProperty rdf:about="https://schema.org/manufacturer"/>
     
 
 
@@ -215,9 +215,9 @@
     
 
 
-    <!-- http://schema.org/Organization -->
+    <!-- https://schema.org/Organization -->
 
-    <owl:Class rdf:about="http://schema.org/Organization"/>
+    <owl:Class rdf:about="https://schema.org/Organization"/>
     
 
 
@@ -273,8 +273,8 @@
         <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://schema.org/manufacturer"/>
-                <owl:someValuesFrom rdf:resource="http://schema.org/Organization"/>
+                <owl:onProperty rdf:resource="https://schema.org/manufacturer"/>
+                <owl:someValuesFrom rdf:resource="https://schema.org/Organization"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>

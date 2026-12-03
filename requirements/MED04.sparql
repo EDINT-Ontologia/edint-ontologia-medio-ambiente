@@ -1,7 +1,7 @@
 
 # MED04  ¿Quién ha fabricado cada sensor?
 
-PREFIX schema: <http://schema.org/>
+PREFIX schema: <https://schema.org/>
 PREFIX edintmed: <https://edint.es/def/medio-ambiente#>
 
 SELECT ?manufacturer ?manufacturerLabel ?sensor 
@@ -15,7 +15,7 @@ ORDER BY ?manufacturer
 
 # Variante: Para un sensor concreto
 
-PREFIX schema: <http://schema.org/>
+PREFIX schema: <https://schema.org/>
 PREFIX edintmed: <https://edint.es/def/medio-ambiente#>
 PREFIX ex: <http://example.org/>
 

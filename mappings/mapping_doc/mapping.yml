@@ -10,7 +10,7 @@ prefixes:
   qudt: http://qudt.org/schema/qudt/
   unit: http://qudt.org/vocab/unit/
   time: http://www.w3.org/2006/time#
-  schema: http://schema.org/
+  schema: https://schema.org/
   edintmed: https://edint.es/def/medio-ambiente#
   edintkos-vars: https://edint.es/kos/variables/
   edintkos-foi: https://edint.es/kos/FeaturesOfInterest/

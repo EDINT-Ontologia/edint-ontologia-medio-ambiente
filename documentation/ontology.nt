@@ -137,9 +137,6 @@ _:genid11 <http://www.w3.org/2000/01/rdf-schema#label> "QUDT"@en .
 # #################################################################
 # 
 # 
-# http://schema.org/manufacturer
-<http://schema.org/manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-# 
 # http://www.opengis.net/ont/geosparql#hasGeometry
 <http://www.opengis.net/ont/geosparql#hasGeometry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 # 
@@ -168,6 +165,9 @@ _:genid11 <http://www.w3.org/2000/01/rdf-schema#label> "QUDT"@en .
 <https://edint.es/def/medio-ambiente#hasSensorType> <http://www.w3.org/2000/01/rdf-schema#label> "has sensor type"@en .
 <https://edint.es/def/medio-ambiente#hasSensorType> <http://www.w3.org/2000/01/rdf-schema#label> "tiene tipo de sensor"@es .
 # 
+# https://schema.org/manufacturer
+<https://schema.org/manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+# 
 # 
 # 
 # #################################################################
@@ -179,9 +179,6 @@ _:genid11 <http://www.w3.org/2000/01/rdf-schema#label> "QUDT"@en .
 # 
 # http://qudt.org/schema/qudt/QuantityKind
 <http://qudt.org/schema/qudt/QuantityKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-# 
-# http://schema.org/Organization
-<http://schema.org/Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 # 
 # http://www.opengis.net/ont/geosparql#Feature
 <http://www.opengis.net/ont/geosparql#Feature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -243,12 +240,12 @@ _:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://edint.es/def/medio-ambiente#EnvironmentalSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://edint.es/def/medio-ambiente#EnvironmentalSensor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/Sensor> .
 <https://edint.es/def/medio-ambiente#EnvironmentalSensor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid14 .
-_:genid14 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://schema.org/Organization> .
-_:genid14 <http://www.w3.org/2002/07/owl#onProperty> <http://schema.org/manufacturer> .
+_:genid14 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://edint.es/def/medio-ambiente#SensorPlatform> .
+_:genid14 <http://www.w3.org/2002/07/owl#onProperty> <http://www.w3.org/ns/sosa/isHostedBy> .
 _:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://edint.es/def/medio-ambiente#EnvironmentalSensor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid15 .
-_:genid15 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://edint.es/def/medio-ambiente#SensorPlatform> .
-_:genid15 <http://www.w3.org/2002/07/owl#onProperty> <http://www.w3.org/ns/sosa/isHostedBy> .
+_:genid15 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://schema.org/Organization> .
+_:genid15 <http://www.w3.org/2002/07/owl#onProperty> <https://schema.org/manufacturer> .
 _:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://edint.es/def/medio-ambiente#EnvironmentalSensor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid16 .
 _:genid16 <http://www.w3.org/2002/07/owl#allValuesFrom> _:genid17 .
@@ -285,6 +282,9 @@ _:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://edint.es/def/medio-ambiente#SensorPlatform> <http://www.w3.org/2000/01/rdf-schema#comment> "Plataforma física o instalación que alberga sensores medioambientales para monitorización."@es .
 <https://edint.es/def/medio-ambiente#SensorPlatform> <http://www.w3.org/2000/01/rdf-schema#label> "Plataforma de sensor"@es .
 <https://edint.es/def/medio-ambiente#SensorPlatform> <http://www.w3.org/2000/01/rdf-schema#label> "Sensor platform"@en .
+# 
+# https://schema.org/Organization
+<https://schema.org/Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 # 
 # 
 # 

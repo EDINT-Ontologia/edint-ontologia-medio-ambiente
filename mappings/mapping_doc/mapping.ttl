@@ -9,7 +9,7 @@
 @prefix qudt: <http://qudt.org/schema/qudt/>.
 @prefix unit: <http://qudt.org/vocab/unit/>.
 @prefix time: <http://www.w3.org/2006/time#>.
-@prefix schema: <http://schema.org/>.
+@prefix schema: <https://schema.org/>.
 @prefix edintmed: <https://edint.es/def/medio-ambiente#>.
 @prefix edintkos-vars: <https://edint.es/kos/EnvironmentalProperty/>.
 @prefix edintkos-foi: <https://edint.es/kos/FeaturesOfInterest/>.

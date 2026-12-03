@@ -12,8 +12,7 @@
      xmlns:vann="http://purl.org/vocab/vann/"
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:vocab="https://w3id.org/widoco/vocab#"
-     xmlns:schema="https://schema.org/"
-     xmlns:schema1="http://schema.org/">
+     xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="https://edint.es/def/medio-ambiente">
         <owl:versionIRI rdf:resource="https://edint.es/def/medio-ambiente/0.2.1"/>
         <owl:imports rdf:resource="http://qudt.org/2.1/schema/qudt"/>
@@ -253,13 +252,6 @@
     
 
 
-    <!-- http://schema.org/manufacturer -->
-
-
-    <owl:ObjectProperty rdf:about="http://schema.org/manufacturer"/>
-    
-
-
     <!-- http://www.opengis.net/ont/geosparql#hasGeometry -->
 
 
@@ -316,6 +308,13 @@
     
 
 
+    <!-- https://schema.org/manufacturer -->
+
+
+    <owl:ObjectProperty rdf:about="https://schema.org/manufacturer"/>
+    
+
+
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
@@ -332,13 +331,6 @@
 
 
     <owl:Class rdf:about="http://qudt.org/schema/qudt/QuantityKind"/>
-    
-
-
-    <!-- http://schema.org/Organization -->
-
-
-    <owl:Class rdf:about="http://schema.org/Organization"/>
     
 
 
@@ -461,14 +453,14 @@
         <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://schema.org/manufacturer"/>
-                <owl:someValuesFrom rdf:resource="http://schema.org/Organization"/>
+                <owl:onProperty rdf:resource="http://www.w3.org/ns/sosa/isHostedBy"/>
+                <owl:someValuesFrom rdf:resource="https://edint.es/def/medio-ambiente#SensorPlatform"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://www.w3.org/ns/sosa/isHostedBy"/>
-                <owl:someValuesFrom rdf:resource="https://edint.es/def/medio-ambiente#SensorPlatform"/>
+                <owl:onProperty rdf:resource="https://schema.org/manufacturer"/>
+                <owl:someValuesFrom rdf:resource="https://schema.org/Organization"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -524,6 +516,13 @@
         <rdfs:label xml:lang="es">Plataforma de sensor</rdfs:label>
         <rdfs:label xml:lang="en">Sensor platform</rdfs:label>
     </owl:Class>
+    
+
+
+    <!-- https://schema.org/Organization -->
+
+
+    <owl:Class rdf:about="https://schema.org/Organization"/>
     
 
 

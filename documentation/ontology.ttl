@@ -164,10 +164,6 @@ _:genid11 rdfs:label "QUDT"@en ,
 #    Object Properties
 #################################################################
 
-###  http://schema.org/manufacturer
-<http://schema.org/manufacturer> rdf:type owl:ObjectProperty .
-
-
 ###  http://www.opengis.net/ont/geosparql#hasGeometry
 <http://www.opengis.net/ont/geosparql#hasGeometry> rdf:type owl:ObjectProperty .
 
@@ -202,16 +198,16 @@ _:genid11 rdfs:label "QUDT"@en ,
                           "tiene tipo de sensor"@es .
 
 
+###  https://schema.org/manufacturer
+<https://schema.org/manufacturer> rdf:type owl:ObjectProperty .
+
+
 #################################################################
 #    Classes
 #################################################################
 
 ###  http://qudt.org/schema/qudt/QuantityKind
 <http://qudt.org/schema/qudt/QuantityKind> rdf:type owl:Class .
-
-
-###  http://schema.org/Organization
-<http://schema.org/Organization> rdf:type owl:Class .
 
 
 ###  http://www.opengis.net/ont/geosparql#Feature
@@ -287,12 +283,12 @@ _:genid11 rdfs:label "QUDT"@en ,
 :EnvironmentalSensor rdf:type owl:Class ;
                      rdfs:subClassOf <http://www.w3.org/ns/sosa/Sensor> ,
                                      [ rdf:type owl:Restriction ;
-                                       owl:onProperty <http://schema.org/manufacturer> ;
-                                       owl:someValuesFrom <http://schema.org/Organization>
-                                     ] ,
-                                     [ rdf:type owl:Restriction ;
                                        owl:onProperty <http://www.w3.org/ns/sosa/isHostedBy> ;
                                        owl:someValuesFrom :SensorPlatform
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty <https://schema.org/manufacturer> ;
+                                       owl:someValuesFrom <https://schema.org/Organization>
                                      ] ,
                                      [ rdf:type owl:Restriction ;
                                        owl:onProperty <http://www.w3.org/ns/sosa/observes> ;
@@ -330,6 +326,10 @@ _:genid11 rdfs:label "QUDT"@en ,
                              "Plataforma física o instalación que alberga sensores medioambientales para monitorización."@es ;
                 rdfs:label "Plataforma de sensor"@es ,
                            "Sensor platform"@en .
+
+
+###  https://schema.org/Organization
+<https://schema.org/Organization> rdf:type owl:Class .
 
 
 #################################################################
